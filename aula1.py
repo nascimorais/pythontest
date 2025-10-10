@@ -48,3 +48,7 @@ if nota >= 30 and nota < 60:
  print("A nota está abaxo da média portanto o aluno está de sub")    
 
  
+
+
+
+ 
