@@ -1,0 +1,10 @@
+lista1 = [1,2,3,4]
+lista2 = [9,8,7,6]
+x = lista1 + lista2
+print(x)
+
+y = lista1 * 3
+print(y)
+
+del y[5]
+print(y)
